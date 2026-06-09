@@ -1,33 +1,65 @@
 ---
-import Unfont from 'unplugin-fonts/astro/component.astro';
 import Navbar from "@components/navigation/Navbar.astro";
 import Footer from "@components/section/Footer.astro";
 import "../styles/main.css";
-const { title } = Astro.props;
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = "Cárnicas Arroyo C.B. - Tu carnicería tradicional en Alcázar de San Juan. Embutidos de elaboración propia, carnes frescas, servicio a domicilio gratuito. Teléfono: 926 54 69 79",
+} = Astro.props;
 ---
 
 <!DOCTYPE html>
-<html lang="es" x-data="theme()" :class="$store.app.isDark ? 'dark' : ''">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <Unfont />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <link rel="icon" type="image/svg+xml" href="/img/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
-    <title>Cárnicas Arroyo {"| " + title}</title>
+    <title>Cárnicas Arroyo {title !== "Inicio" ? `| ${title}` : ""}</title>
+    <meta name="description" content={description} />
+    <meta name="keywords" content="carnicería, Alcázar de San Juan, embutidos, carnes frescas, servicio a domicilio, chorizos, jamones, vinos, quesos, hamburguesas" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`Cárnicas Arroyo${title !== "Inicio" ? ` | ${title}` : ""}`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/img/home.jpg" />
+    <meta property="og:locale" content="es_ES" />
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MeatEstablishment",
+        "name": "Cárnicas Arroyo C.B.",
+        "image": "/img/home.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "C/Arroyo Mina, 35 Local",
+          "addressLocality": "Alcázar de San Juan",
+          "addressRegion": "Ciudad Real",
+          "addressCountry": "ES"
+        },
+        "telephone": "+34926546979",
+        "url": "https://carnicasarroyo.es",
+        "sameAs": [
+          "https://www.facebook.com/CarnicasArroyoCB/",
+          "https://www.instagram.com/carnicasarroyo/"
+        ]
+      }
+    </script>
   </head>
-  <body x-data="homeSpy()">
-    <!-- Navbar -->
+  <body>
     <Navbar />
-
-    <!-- Body slot -->
-    <slot />
-
-    <!-- Footer -->
+    <main>
+      <slot />
+    </main>
     <Footer />
-
-    <!-- Main script -->
-    <script src="../js/main"></script>
+    <script src="../js/main.js"></script>
   </body>
 </html>

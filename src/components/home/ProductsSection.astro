@@ -1,0 +1,131 @@
+---
+const categories = [
+  {
+    title: "Carnes Frescas",
+    description: "Ternera, cerdo, pollo y cordero. Selección diaria de las mejores piezas.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>`,
+    color: "text-red-600",
+    bg: "bg-red-50",
+    border: "border-red-100",
+    tag: "Fresco diario",
+  },
+  {
+    title: "Embutidos Artesanos",
+    description: "Chorizos tradicionales, salchichas frescas, hamburguesas, chistorra y chorizos de pollo.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>`,
+    color: "text-orange-600",
+    bg: "bg-orange-50",
+    border: "border-orange-100",
+    tag: "Elaboración propia",
+  },
+  {
+    title: "Jamones Ibéricos",
+    description: "Selección de jamones ibéricos y serranos de primera calidad.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>`,
+    color: "text-amber-700",
+    bg: "bg-amber-50",
+    border: "border-amber-100",
+    tag: "Selección especial",
+  },
+  {
+    title: "Vinos y Quesos",
+    description: "Amplia selección de vinos de la región y quesos artesanales de calidad.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>`,
+    color: "text-purple-600",
+    bg: "bg-purple-50",
+    border: "border-purple-100",
+    tag: "Gourmet",
+  },
+  {
+    title: "Pan y Bollería",
+    description: "Pan fresco diario y las típicas tortas de Alcázar, elaboradas con receta tradicional.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z"/></svg>`,
+    color: "text-yellow-600",
+    bg: "bg-yellow-50",
+    border: "border-yellow-100",
+    tag: "Fresco diario",
+  },
+  {
+    title: "Legumbres",
+    description: "Legumbres de primera calidad: lentejas, garbanzos, judías y alubias seleccionadas.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+    color: "text-green-700",
+    bg: "bg-green-50",
+    border: "border-green-100",
+    tag: "Primera calidad",
+  },
+  {
+    title: "Hamburguesas",
+    description: "Hamburguesas de ternera, ibéricas y de pollo. Elaboradas a diario en nuestro obrador.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>`,
+    color: "text-red-700",
+    bg: "bg-red-50",
+    border: "border-red-100",
+    tag: "Elaboración propia",
+  },
+  {
+    title: "Productos Locales",
+    description: "Aceites, conservas y productos típicos de la zona manchega seleccionados con cuidado.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>`,
+    color: "text-teal-600",
+    bg: "bg-teal-50",
+    border: "border-teal-100",
+    tag: "De la tierra",
+  },
+];
+---
+
+<section id="productos" class="bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <!-- Header -->
+    <div class="text-center max-w-2xl mx-auto mb-14 lg:mb-16">
+      <p class="text-primary-600 font-semibold text-sm uppercase tracking-widest mb-3">Lo que ofrecemos</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4">
+        Nuestros productos
+      </h2>
+      <p class="text-gray-500 text-lg">
+        Carnicería tradicional con elaboración propia. Todo lo que necesitas para tu mesa, fresco cada día.
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {categories.map((cat) => (
+        <div class:list={[
+          "group relative rounded-2xl border p-6 hover:shadow-lg transition-all duration-300 hover:-translate-y-1",
+          cat.border, "bg-white"
+        ]}>
+          <!-- Tag -->
+          <span class:list={[
+            "absolute top-4 right-4 text-xs font-medium px-2.5 py-1 rounded-full",
+            cat.bg, cat.color
+          ]}>
+            {cat.tag}
+          </span>
+
+          <!-- Icon -->
+          <div class:list={["w-14 h-14 rounded-xl flex items-center justify-center mb-4", cat.bg, cat.color]}>
+            <Fragment set:html={cat.icon} />
+          </div>
+
+          <!-- Content -->
+          <h3 class="font-bold text-gray-900 text-base mb-2">{cat.title}</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">{cat.description}</p>
+        </div>
+      ))}
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-12">
+      <a
+        href="/galeria"
+        class="inline-flex items-center gap-2 bg-primary-800 hover:bg-primary-900 text-white font-semibold px-8 py-4 rounded-xl transition-colors duration-200 shadow-md hover:shadow-lg"
+      >
+        Ver galería del establecimiento
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>

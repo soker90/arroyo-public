@@ -1,0 +1,44 @@
+[
+  {
+    "author": "María García López",
+    "rating": 5,
+    "text": "Llevo años comprando aquí y siempre me sorprende la calidad. Los chorizos caseros están buenísimos y el trato es inmejorable. Totalmente recomendable.",
+    "relativeTime": "hace 1 semana",
+    "profilePhoto": ""
+  },
+  {
+    "author": "Antonio Martínez",
+    "rating": 5,
+    "text": "El mejor sitio para comprar carne en Alcázar. Las hamburguesas de elaboración propia son espectaculares. El servicio a domicilio es muy cómodo y siempre puntual.",
+    "relativeTime": "hace 2 semanas",
+    "profilePhoto": ""
+  },
+  {
+    "author": "Isabel Sánchez",
+    "rating": 5,
+    "text": "Productos fresquísimos y de primera calidad. Las salchichas caseras y la chistorra son una delicia. El personal siempre muy amable y atentos.",
+    "relativeTime": "hace 3 semanas",
+    "profilePhoto": ""
+  },
+  {
+    "author": "Juan Carlos Pérez",
+    "rating": 5,
+    "text": "Carnicería de toda la vida con productos excelentes. Pido siempre por WhatsApp y me lo traen a casa sin problema. Muy recomendable.",
+    "relativeTime": "hace 1 mes",
+    "profilePhoto": ""
+  },
+  {
+    "author": "Rosa Fernández",
+    "rating": 5,
+    "text": "Calidad excepcional en todos sus productos. Las tortas de Alcázar y el pan son un complemento perfecto. Una carnicería de confianza.",
+    "relativeTime": "hace 1 mes",
+    "profilePhoto": ""
+  },
+  {
+    "author": "Miguel Ángel Torres",
+    "rating": 5,
+    "text": "Imposible encontrar mejor calidad en la zona. Los embutidos de elaboración propia tienen un sabor auténtico que ya no se encuentra en ningún lado. 100% recomendado.",
+    "relativeTime": "hace 2 meses",
+    "profilePhoto": ""
+  }
+]
