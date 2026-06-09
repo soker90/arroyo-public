@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  /* Fonts */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand colors - Blue primary */
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+  --color-primary-950: #172554;
+
+  /* WhatsApp green */
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #128c7e;
+
+  /* Custom breakpoints */
+  --breakpoint-xs: 480px;
+  --breakpoint-ptablet: 768px;
+  --breakpoint-ltablet: 1024px;
+}
+
+/* Google Fonts already imported at top */
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #111827;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accessibility */
+.tw-accessibility {
+  outline: none;
+}
+.tw-accessibility:focus-visible {
+  outline: 2px dashed #94a3b8;
+  outline-offset: 2px;
+}
+
+/* Navbar transition */
+#navbar {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Mobile menu */
+#mobile-menu {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+#mobile-menu.hidden {
+  display: none;
+}
+
+/* Gallery lightbox */
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+/* Slim scrollbar */
+.slimscroll::-webkit-scrollbar {
+  width: 6px;
+}
+.slimscroll::-webkit-scrollbar-thumb {
+  border-radius: 0.75rem;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* Hero image overlay */
+.hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(30, 64, 175, 0.85) 0%,
+    rgba(30, 58, 138, 0.75) 100%
+  );
+}
+
+/* Testimonials animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease forwards;
+}

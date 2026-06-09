@@ -1,0 +1,7 @@
+---
+const { class: className } = Astro.props;
+---
+
+<section class:list={["w-full py-16 px-4 bg-gray-50", className]}>
+  <slot />
+</section>

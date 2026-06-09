@@ -1,0 +1,24 @@
+---
+import Layout from "@layouts/Default.astro";
+import GalleryGrid from "@components/galeria/GalleryGrid.astro";
+import YoutubeEmbed from "@components/galeria/YoutubeEmbed.astro";
+---
+
+<Layout
+  title="Galería"
+  description="Galería de fotos de Cárnicas Arroyo. Echa un vistazo a nuestro establecimiento y productos en Alcázar de San Juan."
+>
+  <!-- Page header -->
+  <div class="bg-primary-800 pt-28 pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-blue-200 font-semibold text-sm uppercase tracking-widest mb-3">Imágenes</p>
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-4">Galería</h1>
+      <p class="text-blue-100 text-lg max-w-xl mx-auto">
+        Fotos reales de nuestro establecimiento, productos y elaboración artesanal.
+      </p>
+    </div>
+  </div>
+
+  <GalleryGrid />
+  <YoutubeEmbed youtubeId="scULzbb3vZI" />
+</Layout>

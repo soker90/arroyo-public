@@ -1,0 +1,11 @@
+---
+const { class: className } = Astro.props;
+---
+
+<div class:list={["w-full max-w-xl mb-14", className]}>
+  <h4 class="font-semibold text-xs tracking-widest uppercase mb-3 text-primary-600">
+    {Astro.props.minititle}
+  </h4>
+  <h2 class="text-4xl font-bold mb-4 text-gray-900">{Astro.props.title}</h2>
+  <p class="text-lg text-gray-500">{Astro.props.subtitle}</p>
+</div>
